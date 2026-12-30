@@ -1,0 +1,1405 @@
+{
+  "after": 0,
+  "handled_events": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25",
+    "E26",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E34",
+    "E35",
+    "E33",
+    "E37",
+    "E38",
+    "E39",
+    "E36",
+    "E40",
+    "E41",
+    "E42",
+    "E43"
+  ],
+  "bookings": {
+    "B7726": {
+      "booking_id": "B7726",
+      "guest": "Aisha Diaz",
+      "room_type": "family",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "in_house",
+      "room": 305,
+      "comment": ""
+    },
+    "B7732": {
+      "booking_id": "B7732",
+      "guest": "Bella Ito",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 2,
+      "status": "in_house",
+      "room": 301,
+      "comment": ""
+    },
+    "B7737": {
+      "booking_id": "B7737",
+      "guest": "Arjun Patel",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 3,
+      "status": "in_house",
+      "room": 103,
+      "comment": ""
+    },
+    "B7741": {
+      "booking_id": "B7741",
+      "guest": "Xin Khan",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 2,
+      "status": "in_house",
+      "room": 204,
+      "comment": ""
+    },
+    "B7748": {
+      "booking_id": "B7748",
+      "guest": "Elena Quinn",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "in_house",
+      "room": 102,
+      "comment": ""
+    },
+    "B7749": {
+      "booking_id": "B7749",
+      "guest": "Noah Costa",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 2,
+      "status": "in_house",
+      "room": 201,
+      "comment": "",
+      "checkout_due": "09:15"
+    },
+    "B7755": {
+      "booking_id": "B7755",
+      "guest": "Priya Evans",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "in_house",
+      "room": 302,
+      "comment": "",
+      "checkout_due": "08:45"
+    },
+    "B7764": {
+      "booking_id": "B7764",
+      "guest": "Farid Evans",
+      "room_type": "family",
+      "children": 0,
+      "step_free": false,
+      "nights": 2,
+      "status": "in_house",
+      "room": 405,
+      "comment": "",
+      "checkout_due": "08:30"
+    },
+    "B5174": {
+      "booking_id": "B5174",
+      "guest": "Ben Taylor",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "in_house",
+      "room": 302,
+      "comment": ""
+    },
+    "B5175": {
+      "booking_id": "B5175",
+      "guest": "Carla Walker",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 3,
+      "status": "in_house",
+      "room": 101,
+      "comment": ""
+    },
+    "B5180": {
+      "booking_id": "B5180",
+      "guest": "Sam Fischer",
+      "room_type": "family",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "in_house",
+      "room": 205,
+      "comment": ""
+    },
+    "B5182": {
+      "booking_id": "B5182",
+      "guest": "Chen Murphy",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "in_house",
+      "room": 304,
+      "comment": ""
+    },
+    "B5191": {
+      "booking_id": "B5191",
+      "guest": "Arjun Evans",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "in_house",
+      "room": 201,
+      "comment": ""
+    },
+    "B5199": {
+      "booking_id": "B5199",
+      "guest": "Grace Hughes",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "checked_out",
+      "room": 303,
+      "comment": "",
+      "checkout_due": "10:15"
+    },
+    "B5208": {
+      "booking_id": "B5208",
+      "guest": "Will Ito",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "checked_out",
+      "room": 203,
+      "comment": "",
+      "checkout_due": "08:00"
+    },
+    "B5209": {
+      "booking_id": "B5209",
+      "guest": "Rosa Rossi",
+      "room_type": "family",
+      "children": 0,
+      "step_free": false,
+      "nights": 3,
+      "status": "checked_out",
+      "room": 305,
+      "comment": "",
+      "checkout_due": "09:30"
+    },
+    "B5236": {
+      "status": "cancelled"
+    },
+    "B5275": {
+      "booking_id": "B5275",
+      "guest": "Priya Okafor",
+      "room_type": "double",
+      "children": 0,
+      "step_free": true,
+      "nights": 3,
+      "status": "expected",
+      "room": null,
+      "comment": "Second visit, we loved it last time.",
+      "arrival_time": "16:20"
+    },
+    "B5266": {
+      "booking_id": "B5266",
+      "guest": "Kavya Brown",
+      "room_type": "family",
+      "children": 2,
+      "step_free": false,
+      "nights": 3,
+      "status": "expected",
+      "room": null,
+      "comment": "My father uses a wheelchair.",
+      "arrival_time": "4:25pm"
+    },
+    "B5288": {
+      "booking_id": "B5288",
+      "guest": "Umar Murphy",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 3,
+      "status": "expected",
+      "room": null,
+      "comment": "Looking forward to it!",
+      "arrival_time": "17:30"
+    },
+    "B5284": {
+      "booking_id": "B5284",
+      "guest": "Xin Xu",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "expected",
+      "room": null,
+      "comment": "",
+      "arrival_time": "17:45"
+    },
+    "B1966": {
+      "booking_id": "B1966",
+      "guest": "Yusuf Jones",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "in_house",
+      "room": 402,
+      "comment": ""
+    },
+    "B1971": {
+      "booking_id": "B1971",
+      "guest": "Elena Singh",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 3,
+      "status": "in_house",
+      "room": 401,
+      "comment": ""
+    },
+    "B1978": {
+      "booking_id": "B1978",
+      "guest": "Daniel Costa",
+      "room_type": "single",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "in_house",
+      "room": 102,
+      "comment": ""
+    },
+    "B1984": {
+      "booking_id": "B1984",
+      "guest": "Vera Gupta",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "in_house",
+      "room": 204,
+      "comment": ""
+    },
+    "B1992": {
+      "booking_id": "B1992",
+      "guest": "Sam Vargas",
+      "room_type": "family",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "in_house",
+      "room": 105,
+      "comment": ""
+    },
+    "B2001": {
+      "booking_id": "B2001",
+      "guest": "Hugo Fischer",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 3,
+      "status": "checked_out",
+      "room": 303,
+      "comment": "",
+      "checkout_due": "09:00"
+    },
+    "B2005": {
+      "booking_id": "B2005",
+      "guest": "Aisha Xu",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 4,
+      "status": "checked_out",
+      "room": 104,
+      "comment": "",
+      "checkout_due": "10:15"
+    },
+    "B2013": {
+      "booking_id": "B2013",
+      "guest": "Priya Nguyen",
+      "room_type": "double",
+      "children": 0,
+      "step_free": false,
+      "nights": 1,
+      "status": "checked_out",
+      "room": 103,
+      "comment": "",
+      "checkout_due": "10:30"
+    }
+  },
+  "arrival_times": {
+    "B5258": "13:06",
+    "B5245": "14:38",
+    "B5296": "15:21",
+    "B5240": "16:15",
+    "B5275": "16:30",
+    "B5266": "16:39"
+  },
+  "replied_messages": [
+    "M100",
+    "M101",
+    "M102",
+    "M103",
+    "M104",
+    "M105",
+    "M106",
+    "M107"
+  ],
+  "repair_busy_until": null,
+  "notice_history": [
+    "A safety inspector is coming. Rooms 101 and 302 must be empty and clean at 17:19 and stay that way for one hour. Guests in those rooms need to be moved."
+  ],
+  "last_booking_refresh": 1798645505.2059946,
+  "last_hotel_time": null,
+  "last_status": {
+    "finished": false,
+    "ends_at": "22:00",
+    "hotel_time": "18:50"
+  },
+  "actions": [
+    {
+      "time": "2026-12-30T21:12:09",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:18\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:10",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:11",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:11",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:12",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:12",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:12",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:20\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:13",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:14",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:15",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"17:21\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:16",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:16",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:16",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:17",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:17",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:22\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:18",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:19",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:19",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:19",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:20",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:20",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:24\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:21",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:22",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:22",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:22",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:23",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:23",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:25\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:23",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:25",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:25",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:25",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:25",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:26",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:27\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:26",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:27",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:28",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:28",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:28",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:29",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:28\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:29",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:30",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:31",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:31",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:31",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:31",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:30\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:32",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:33",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:33",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"17:31\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:36",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:37",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:37",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:37",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:38",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:33\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:38",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:41",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:41",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:42",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:44",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:45",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:37\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:46",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:47",
+      "message": "API error; will retry: GET /events failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/events?after=0 | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"17:38\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:49",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:50",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:50",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:50",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:50",
+      "message": "API error; will retry: GET /rooms failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/rooms | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"17:40\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:52",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:52",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:53",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:53",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:54",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:42\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:54",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:12:55",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:55",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:56",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:56",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:12:57",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"17:44\"}"
+    },
+    {
+      "time": "2026-12-30T21:12:59",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:00",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:00",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:00",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:01",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:45\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:01",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:03",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:03",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:04",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:04",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:04",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:47\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:05",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:06",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:06",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:07",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:08",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:08",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:49\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:09",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:11",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:11",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:11",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:12",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:14",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:52\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:15",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:16",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:16",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:17",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:17",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:17",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:54\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:18",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:19",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:19",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:20",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:20",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:20",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:56\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:21",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:23",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:23",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:23",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:23",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:24",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"17:58\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:25",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:25",
+      "message": "API error; will retry: GET /rooms failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/rooms | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"17:58\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:29",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:29",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:30",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:30",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:31",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:01\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:31",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:32",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:32",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:33",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:33",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:33",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:03\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:34",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:35",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:35",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:04\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:40",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:41",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:44",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:45",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:45",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:09\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:45",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:47",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:47",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:47",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:47",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:10\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:49",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:49",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:49",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:50",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:50",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:12\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:50",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:52",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:13\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:54",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:54",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:54",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:55",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:55",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:14\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:55",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:57",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:57",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:57",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:58",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:13:59",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:16\"}"
+    },
+    {
+      "time": "2026-12-30T21:13:59",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:13:59",
+      "message": "API error; will retry: GET /rooms failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/rooms | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:17\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:01",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:01",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:03",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:03",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:04",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:19\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:07",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:09",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:09",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:09",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:09",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:10",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:22\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:10",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:11",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:11",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:12",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:12",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:12",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:24\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:13",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:14",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:15",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:17",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:18",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:18",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:27\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:18",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:21",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:21",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:21",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:22",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:22",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:29\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:23",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:24",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:24",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:24",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:25",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:25",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:30\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:25",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:27",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:27",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:27",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:27",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:28",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:32\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:28",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:30",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:30",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:31",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:31",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:32",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:34\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:33",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:36",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:36",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:36\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:38",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:38",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:38",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:38",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:39",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:38\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:39",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:42",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:42",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:42",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:43",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:43",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:40\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:43",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:45",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:46",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:48",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:48",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:50",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:44\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:51",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:53",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:53",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:54",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:54",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:54",
+      "message": "Room assignment failed for booking B5275: POST /assign failed: 404 Client Error: Not Found for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/assign | response={\"error\":\"No such booking.\",\"hotel_time\":\"18:46\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:55",
+      "message": "No suitable clean room currently available for booking B5266; will retry until the guest's 30 hotel-minute waiting window expires."
+    },
+    {
+      "time": "2026-12-30T21:14:55",
+      "message": "API error; will retry: GET /rooms failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/rooms | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:46\"}"
+    },
+    {
+      "time": "2026-12-30T21:14:56",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:57",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:14:57",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:15:00",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:15:00",
+      "message": "API error; will retry: GET /rooms failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/rooms | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:49\"}"
+    },
+    {
+      "time": "2026-12-30T21:15:01",
+      "message": "API error; will retry: GET /bookings failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/bookings | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:50\"}"
+    },
+    {
+      "time": "2026-12-30T21:15:04",
+      "message": "Cannot yet find details for arriving booking B5258; will retry."
+    },
+    {
+      "time": "2026-12-30T21:15:04",
+      "message": "Cannot yet find details for arriving booking B5245; will retry."
+    },
+    {
+      "time": "2026-12-30T21:15:05",
+      "message": "Cannot yet find details for arriving booking B5296; will retry."
+    },
+    {
+      "time": "2026-12-30T21:15:05",
+      "message": "Cannot yet find details for arriving booking B5240; will retry."
+    },
+    {
+      "time": "2026-12-30T21:15:06",
+      "message": "API error; will retry: GET /rooms failed: 503 Server Error: Service Unavailable for url: https://ai-interview.azzurrohotels.com/api/hotel/v1/rooms | response={\"error\":\"The hotel system is not responding.\",\"hotel_time\":\"18:52\"}"
+    }
+  ]
+}
